@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button onclick="passgenerator()">Generate pass</button>
+  <!-- <h1 id="pass"></h1>  -->
+   <h2 id="password"></h2>
+  <!-- <h1 id="msg">good night</h1>
+  <button onclick="red()">red</button>
+   <button onclick="blue()">blue</button>
+    <button onclick="green()">green</button> -->
+  <!-- <button onclick="answer(10)">10</button>
+  <button onclick="answer(12)">12</button>
+  <button onclick="answer(8)">8</button>
+  <button onclick="answer(14)">14</button> -->
+
+  <!-- <INPUT ID="task">
+    <button onclick="addtask()">add</button>
+    <button onclick="deletetask()">delete</button>
+    <ul id="list"></ul> -->
+
+  <!-- <h1 id="msg">security message</h1>
+  <button onclick="hide()">hide</button>
+  <button onclick="show()">show</button> -->
+  <!-- <button onclick="red()">RED</button>
+  <button onclick="blue()">BLUE</button>
+  <button onclick="green()">GREEN</button> -->
+  <!-- <input id="num1">
+  <input id="num2">
+  <button onclick="add()">+</button>
+   <button onclick="sub()">-</button>
+    <button onclick="div()">/</button>
+     <button onclick="multi()">*</button>
+
+  <h1 id="result"></h1> -->
+
+  <script>
+    // function passgenerator(){
+    // let variables=["a","3","t","5","e"];
+    // let randomindex=Math.floor(Math.random()*variables.length);
+    
+
+    //  let password=variables[randomindex];
+    // document.getElementById("pass").innerText=password;
+    // }
+    function passgenerator(){
+    let variable=["c","h","v","a","r","a","n","t","5","e"];
+    // let variables=["a","3","t","5","e"];
+    let first=variable[Math.floor(Math.random()*variable.length)];
+    let second=variable[Math.floor(Math.random()*variable.length)];
+    let third=variable[Math.floor(Math.random()*variable.length)];
+    let fourth=variable[Math.floor(Math.random()*variable.length)];
+    let fifth=variable[Math.floor(Math.random()*variable.length)];
+    let sixth=variable[Math.floor(Math.random()*variable.length)];
+     let password=first+second+third+fourth+fifth+sixth;
+    document.getElementById("password").innerText=password;
+    }
+    
+    // let count=10;
+    // function showtime(){
+    //   // let now= new Date();
+    
+    //   document.getElementById("clock").innerText=count;
+    
+    //  count=--count;
+      
+    //   if(count<0)
+    //   {
+      
+      
+    //     document.getElementById("clock").innerText="time over";
+    //   }
+    
+    // }
+    // setInterval(showtime, 1000);
+    // setInterval(showtime, 1000);
+    //  function red(){
+    //   document.getElementById("msg").style.backgroundColor=red;
+    //  }
+    //  function blue(){
+    //   document.getElementById("msg").style.backgroundColor=blue;
+    //  }
+    //  function green(){
+    //   document.getElementById("msg").style.backgroundColor=green;
+    //  }
+    //  function answer(answer){
+    //   if (answer==10)
+    //  {
+    //   document.getElementById("quiz").innerText="coorect";
+    //  }
+    //  else{
+    //     document.getElementById("quiz").innerText="incorrect";
+    //  }
+    //  }
+    // function change(){
+    
+    // document.getElementById("msg").innerHTML =<h1>+"task"+</h1>;
+    // }
+    //  function deletetask(){
+    //   let task=document.getElementById("task").value;
+    //   let list= document.getElementById("list");list.innerHTML -="<li>" + task + "</li>";
+    // }
+    // function hide(){
+    //   document.getElementById("msg").style.display="none";
+    // }
+    //  function show(){
+    //   document.getElementById("msg").style.display="block";
+    // }
+
+    // function red(){
+    //   document.getElementById("msg").style.color="red";
+    // }
+    //  function blue(){
+    //   document.getElementById("msg").style.color="blue";
+    // }
+    //  function green(){
+    //   document.getElementById("msg").style.color="green";
+    // }
+    // function add(){
+    //   let num1= Number(document.getElementById("num1").value);
+    //   let num2= Number(document.getElementById("num2").value);
+    //     let sum= num1+num2;
+    //     document.getElementById("result").innerText=sum;
+    // }
+    // function sub(){
+    //   let num1= Number(document.getElementById("num1").value);
+    //   let num2= Number(document.getElementById("num2").value);
+    //     let sub= num1-num2;
+    //     document.getElementById("result").innerText=sub;
+    // }
+    // function div(){
+    //   let num1= Number(document.getElementById("num1").value);
+    //   let num2= Number(document.getElementById("num2").value);
+    //     let divide= num1/num2;
+    //     document.getElementById("result").innerText=divide;
+    // }
+    // function multi(){
+    //   let num1= Number(document.getElementById("num1").value);
+    //   let num2= Number(document.getElementById("num2").value);
+    //     let multiply= num1*num2;
+    //     document.getElementById("result").innerText=multiply;
+    // }
+      
+  //   function checkage(){
+  //     let age= document.getElementById("age").value;
+    
+  //     if(age>=18)
+  //   {
+  //      document.getElementById("result").innerText="adult";
+  //   }
+  //   else{
+  //      document.getElementById("result").innerText="minor";
+  //   }
+  // }
+    
+   
+  </script>
+</body>
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animated Menu</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <header>
+        <section class="header-title-line">
+            <h1>Anime.com</h1>
+            <button class="menu-button">
+                <div class="menu-icon"></div>
+            </button>
+        </section>
+
+        <nav>
+            <ul>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#">Forum</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+    </main>
+
+</body>
+
+</html> -->
+ 
+ 
+ 
+ <!-- lesson 22 animators 
+  
+   <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms & Transitions</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <main>
+        <div class="square">🚀</div>
+        <div class="square">🔥</div>
+        <div class="square animate">🌮</div>
+    </main>
+
+</body>
+
+</html>  -->
+
+<!-- 
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+      <title>project- card</title>
+           <meta charset="UTF-8">
+          <meta name="description"   content="this is my page">
+          <STYLE>
+            a{
+              text-decoration: none;
+              cursor: pointer;
+              color: black;
+            }
+
+            a:visited{
+              color:red;
+            }
+
+            a:hover {
+
+              color: green;
+            } -->
+          <!-- </STYLE> 
+         <link rel="stylesheet"  href="main.css"> 
+
+    </head>
+    <body>
+     
+   <header>
+        <h1>family</h1>
+           <nav>
+            <ul>
+                <li>
+                   <a href="#siddu">profile1></a>
+                </li>
+                <li>
+                   <a href="#lucky">profile2></a>
+                </li>
+                <li>
+                   <a href="#mickul">profile3></a>
+                </li>
+            </ul>
+          </nav>
+   </header>
+
+      <main>
+        <article id="siddu" class="card"> 
+           <figure>
+              <img src="img/siddu.jpg" alt="siddu yadav"
+               width="250" height="350">
+              <figcaption><span class="nowrap">siddu yadav</span></figcaption>
+           </figure>
+             <p><q>family mem1</q></p>
+        </article>
+         <article id="lucky" class="card"> 
+           <figure>
+              <img src="img/lucky.jpg" 
+              alt="lucky" width="250" height="350">
+              <figcaption><span class="nowrap">lucky yadav</span></figcaption>
+           </figure>
+             <p><q>family mem2</q></p>
+        </article>
+         <article id="mickul" class="card"> 
+           <figure>
+              <img src="img/mickul yadav.jpg"
+               alt="mickul yadav" width="250" height="350">
+              <figcaption><span class="nowrap">mickul yadav</span></figcaption>
+           </figure>
+             <p><q>family mem3</q></p>
+        </article>
+      </main>
+      
+      <footer>
+        <p>&copy;charan.yt</p>
+      </footer>  --> 
+      <!-- <section>
+            <p class="click">kitten</p>
+    </section>  -->
+     <!-- <section class="example">
+      <p>
+        <img src="img/placekitten.jpeg" alt="this kitten is very 
+        beautiful" width="420" height="320">
+        this kitten was very beautiful
+      </p>
+     </section> -->
+     
+     <!--creating a kitten profile-->
+      <!-- <div class="container">
+        <section class="hero">
+          <figure class="profile-picture">
+            <img src="img/placekitten.jpeg" alt="kitten"
+            title="beautiful kitten" width="300" height="250">
+            <figcaption>chintu_yadav00</figcaption>
+          </figure>
+          <h1 class="h1"> 
+            <span class="nowrap">hi</span>
+            <span class="nowrap">iam kitten</span>
+          </h1>
+        </section>
+      </div> -->
+
+      <!--ending of creation of kitten profile-->
+       <!-- <div class="float left">FLOATS</div>
+       <section class="block">
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+         Et maiores reiciendis consequatur placeat nesciunt natus
+          excepturi odit temporibus qui minus.</p>
+      <p>Consectetur aut corrupti, velit labore mollitia non
+         repellendus incidunt blanditiis esse. Sint dolor
+          nihil libero, impedit voluptates accusantium dignissimos 
+          eligendi.</p>
+          </section>
+      <p>Expedita quam alias tempore officiis corrupti voluptatum velit
+         pariatur. Quisquam ipsam saepe omnis! Tempore, nobis ratione
+          voluptas beatae expedita laboriosam.</p>
+      <p>Esse praesentium quo rerum cupiditate commodi a ratione soluta 
+        quos aut, neque culpa ipsa officia officiis perferendis iusto
+         fugit expedita?</p> 
+    <div class="float right">FLOATS</div> 
+    <section>
+      <p>Sed aut eaque nulla corporis quam quibusdam illo facilis
+        exercitationem corrupti iusto sit hic ex, obcaecati 
+         reprehenderit nobis perferendis!</p>
+      <p>Ipsum ipsam sequi fuga facilis, explicabo inventore? Quam at
+         necessitatibus natus laborum quas neque eligendi animi! Dolores repellat vero unde!</p>
+      <p>Quo eius dolores placeat non cum nesciunt velit, eligendi voluptas veniam quam, numquam a architecto amet quas ipsam! Suscipit, dignissimos!</p>
+      <p>Enim non nisi officia culpa officiis. Beatae, nihil iste ea mollitia tenetur sequi consectetur facilis quaerat sint consequuntur asperiores incidunt.</p>
+      <p>Sed facilis nulla sequi excepturi! Officia alias expedita amet animi nulla atque nostrum rerum quos deleniti, nam eveniet molestias nihil?</p>
+      <p>Totam reprehenderit ducimus, molestias, eligendi deleniti praesentium sequi laboriosam mollitia cupiditate ipsam suscipit, vitae explicabo expedita accusantium unde cum aut.</p>
+      </section> -->
+      <!-- <div class="colum"></div>
+      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur, consequatur?</p>
+      <p>Accusamus nam, velit eaque libero corporis voluptatum aspernatur temporibus eius.</p>
+      <p>Sint dicta libero eum, nulla architecto consequuntur at et quos.</p>
+      <p>Quas, expedita ipsam tempore ullam quisquam quaerat sunt sit sequi!</p>
+      <p>Rerum veniam error magnam dolores quisquam molestias asperiores illo in.</p>  -->
+
+      <!-- <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+      </div> -->
+      
+      <!-- <header>
+        <h1>this is our box</h1>
+      </header> -->
+      <!-- <main class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod mollitia veniam molestiae illo voluptates repellendus ab similique, animi facere, ipsum nulla nostrum veritatis 
+            a. Dicta eaque ullam fugit dolores nesciunt?</p>
+
+             <div class="circle"><
+            /div>
+        </main> -->
+        
+        <!-- <h1>my courses</h1>
+        <ul>
+     <li>this is my first project is called  <a href="">python</a></li>
+     <li>CAN YOU CHECK MY CODES <a href="index.HTML">my cpdes</a></li>
+       <li>about the full details click this link <a href="">full details</a></li>
+       </ul>
+
+       <h2>my projects</h2>
+       <ol>
+        <li>python</li> -->
+    <!-- clean portfolio webpage with:
+    heder navigation
+    about <section>
+      skills list
+      project section
+      contact section [with styled links] -->
+
+      <!--header-->
+       <!-- <header>
+           <nav>
+              <li>         <a href="#geme">geme</a> </li> 
+           <li>         <a href="#home">home</a> </li> 
+           <li>         <a href="#about">about</a></li> 
+           <li>          <a href="#skills">my skills</a></li> 
+            <li>         <a href="#contact">my contact</a></li> 
+
+           </nav>
+       </header>
+
+      <section id="about">
+          <ul>
+            <h1>About myself</h1>
+          
+           <li> <p>iam s charan kumar, iam studying degree 1st year,
+            i am born in 2007</p></li> 
+         </ul>
+      </section>
+
+      <section id="skills">
+         <ol>
+           <h1>my learned skills</h1>
+
+           <p>there are some projects i ve done and i learned some below skills</p>
+             <li>python</li>
+             <li>html</li>
+             <li>c lang</li>
+             <li>css</li>
+          <p><em>HERE MY PROJECTS</em></p>
+             <li>calculator</li>
+             <li>profotilo</li>
+        </ol>
+      </section>
+
+      <section id="contact">
+        <form>
+        <ol>
+           <article>
+            <h2>CONTACT ME</h2>
+            <form id="https:// httpbin.org/get." method="get">
+            <p>
+            <label for="firstname">Firstname:</label> 
+            <input type="text" name="FIRSTNAME:" id="FIRSTNAME:"
+             placeholder="sirnam"
+             autocomplete="on" required>
+             </p>
+             <p>
+            <label for="lastname">Lastname:</label> 
+            <input type="text" name="lastname" id="lastname"  -->
+            <!-- placeholder="charan kumar" required >
+          </p>
+          <p>
+             <label for="phone number">phone number:</label> 
+            <input type="tel" name="phone number" id="phone number"
+             placeholder="55555555555" 
+            pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"  required>
+          </p>
+            <fieldset>
+            <legend>comment your thought</legend>
+            <textarea name="message" id="message" cols="30" rows="10"
+             placeholder="type your commet" required></textarea>
+          </fieldset>
+          <br>
+          <button type="submit">submit</button>
+        </ol>
+        </form>
+        </article>
+      </section>
+      
+      <a href="#">back to top</a> --> 
+     </body>
+</html> 
